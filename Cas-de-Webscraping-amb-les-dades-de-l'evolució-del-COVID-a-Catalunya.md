@@ -1,7 +1,7 @@
 # Introducció al projecte
 ## Membres del projecte
-Lluís Calvo
-Aleix Sicília
+### Lluís Calvo
+### Aleix Sicília
 ## Marc del projecte
 Pràctica 1 de l'assignatura de Tipologia i cicle de vida de les dades del Màster de Ciència de dades de la UOC
 ## Arxius a disposició

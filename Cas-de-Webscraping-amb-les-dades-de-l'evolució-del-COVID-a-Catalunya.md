@@ -15,7 +15,7 @@ S'observa la llicència que s'ha emprat. Es pot consultar amb bloc de notes
 ### 5-README.md
 S'explica de forma breu el projecte
 ### 6-Scraper 
-En aquest document n s'adjunta el codi en Python
+En aquest document s'adjunta el codi en Python
 ### 7-Table_data.csv
 Document on s'adjunta el resultat a 23 de març del 2021, en format CSV
 
